@@ -984,7 +984,6 @@
     }, { threshold: 0.5 });
     els.forEach(el => io.observe(el));
   }
-
   function initMarquee() {
     $$('.mq-track').forEach(t => { t.innerHTML = t.innerHTML + t.innerHTML; });
   }
