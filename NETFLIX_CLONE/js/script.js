@@ -920,7 +920,6 @@
     // Use the native browser cursor.
     // Custom cursor effects have been removed to improve performance.
     document.documentElement.classList.remove('has-cursor');
-
     document.querySelectorAll('.cursor-dot, .cursor-ring').forEach(el => el.remove());
 }
 
