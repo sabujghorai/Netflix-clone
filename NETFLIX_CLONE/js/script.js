@@ -947,7 +947,6 @@
       el.addEventListener('mouseleave', () => { el.style.transform = ''; });
     });
   }
-
   function initMagnetic() {
     $$('.magnetic').forEach(el => {
       el.addEventListener('mousemove', (e) => {
