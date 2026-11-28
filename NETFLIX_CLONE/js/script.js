@@ -1033,7 +1033,6 @@
     const eF = $('#f-email'), pF = $('#f-pass');
     const label = $('#step-label'), prog = $('#progress'), banner = $('#banner');
     email.value = store.get(KEYS.email, '') || '';
-
     s1.addEventListener('submit', (e) => {
       e.preventDefault();
       let ok = true;
