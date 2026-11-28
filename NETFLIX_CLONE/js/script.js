@@ -1080,7 +1080,6 @@
     buildPosterWalls();                 // CSS fallback background
     initNav();
     initPwToggles();
-
     if (page === 'home') {
       renderBillboard();
       renderRows();
