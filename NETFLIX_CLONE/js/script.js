@@ -899,7 +899,6 @@
     ld.className = 'loader';
     ld.innerHTML = `<div class="ld-logo">${'NETFLIX'.split('').map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</div><div class="ld-bar"><i></i></div><div class="ld-num">0%</div>`;
     document.body.appendChild(ld);
-
     const dur = first ? 2000 : 600, t0 = performance.now();
     const bar = $('.ld-bar i', ld), num = $('.ld-num', ld);
     (function tick(now) {
