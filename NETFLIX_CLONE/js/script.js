@@ -998,7 +998,6 @@
     if (!form) return;
     const idF = $('#f-id'), pwF = $('#f-pw'), banner = $('#banner');
     const id = $('#si-id'), pw = $('#si-pw'), rem = $('#si-remember');
-
     const params = new URLSearchParams(location.search);
     if (params.get('registered')) { banner.className = 'banner ok'; banner.textContent = '🎉 Membership created! Sign in to start watching.'; }
 
