@@ -966,7 +966,6 @@
     }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
     items.forEach(el => { if (el.dataset.delay) el.style.setProperty('--d', el.dataset.delay + 's'); io.observe(el); });
   }
-
   function initCounters() {
     const els = $$('[data-count]');
     if (!els.length || !('IntersectionObserver' in window)) return;
