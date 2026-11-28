@@ -1002,7 +1002,6 @@
     if (params.get('registered')) { banner.className = 'banner ok'; banner.textContent = '🎉 Membership created! Sign in to start watching.'; }
     const remembered = store.get(KEYS.remember, '') || store.get(KEYS.email, '');
     if (remembered) id.value = remembered;
-
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       banner.className = 'banner hidden';
