@@ -1097,7 +1097,6 @@
     initCounters();
     initSmoothScroll();
     initProgressUI();
-
     /* build the 3D scene (after fonts, so poster titles use Inter) */
     const mode = (page === 'home' && !getSession()) ? 'hero' : 'ambient';
     const go = () => {
