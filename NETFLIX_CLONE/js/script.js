@@ -1009,7 +1009,6 @@
       if (!isValidId(id.value)) { setError(idF, 'Please enter a valid email or phone number.'); ok = false; } else setError(idF, '');
       if (pw.value.length < 4 || pw.value.length > 60) { setError(pwF, 'Your password must contain between 4 and 60 characters.'); ok = false; } else setError(pwF, '');
       if (!ok) return;
-
       const user = findUser(id.value, pw.value);
       if (!user) {
         banner.className = 'banner bad';
