@@ -922,7 +922,6 @@
     document.documentElement.classList.remove('has-cursor');
     document.querySelectorAll('.cursor-dot, .cursor-ring').forEach(el => el.remove());
 }
-
   function initMouse() {
     mouse.tx = 0; mouse.ty = 0;
     window.addEventListener('mousemove', (e) => {
