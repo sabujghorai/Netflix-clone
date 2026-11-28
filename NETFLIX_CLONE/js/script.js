@@ -1025,7 +1025,6 @@
     const demo = $('#fill-demo');
     if (demo) demo.addEventListener('click', (e) => { e.preventDefault(); id.value = DEMO.email; pw.value = DEMO.password; });
   }
-
   function initStart() {
     const s1 = $('#step1'), s2 = $('#step2');
     if (!s1 || !s2) return;
