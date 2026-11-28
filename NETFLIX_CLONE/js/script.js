@@ -1107,7 +1107,6 @@
     let started = false;
     const once = () => { if (!started) { started = true; go(); } };
     if (document.fonts && document.fonts.ready) { document.fonts.ready.then(once); setTimeout(once, 1200); } else once();
-
     let resizeT;
     window.addEventListener('resize', () => {
       clearTimeout(resizeT);
