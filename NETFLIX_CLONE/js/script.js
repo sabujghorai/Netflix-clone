@@ -1022,7 +1022,6 @@
       setTimeout(() => (location.href = 'index.html'), 650);
     });
     [id, pw].forEach(i => i.addEventListener('input', () => setError(i.closest('.field'), '')));
-
     const demo = $('#fill-demo');
     if (demo) demo.addEventListener('click', (e) => { e.preventDefault(); id.value = DEMO.email; pw.value = DEMO.password; });
   }
