@@ -894,7 +894,6 @@
     let first = true;
     try { first = !sessionStorage.getItem('nf_loaded'); sessionStorage.setItem('nf_loaded', '1'); } catch (e) { /* ignore */ }
     html.classList.add('loading');
-
     const ld = document.createElement('div');
     ld.className = 'loader';
     ld.innerHTML = `<div class="ld-logo">${'NETFLIX'.split('').map((c, i) => `<span style="--i:${i}">${c}</span>`).join('')}</div><div class="ld-bar"><i></i></div><div class="ld-num">0%</div>`;
