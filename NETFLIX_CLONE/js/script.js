@@ -1091,7 +1091,6 @@
     }
     if (page === 'signin') initSignin();
     if (page === 'start')  initStart();
-
     initTilt();
     initMagnetic();
     initReveal();
