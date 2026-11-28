@@ -915,7 +915,6 @@
       }
     })(t0);
   }
-
   function initCursor() {
     // Use the native browser cursor.
     // Custom cursor effects have been removed to improve performance.
