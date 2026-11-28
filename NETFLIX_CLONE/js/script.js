@@ -838,7 +838,6 @@
 
     function loop(time) {
       if (scroll.lenis) scroll.lenis.raf(time);
-
       /* dt = 1 at 60fps, 0.5 at 120fps – keeps the feel identical on every screen */
       const dt = Math.min(3, (time - (loop._t || time)) / 16.667 || 1);
       loop._t = time;
