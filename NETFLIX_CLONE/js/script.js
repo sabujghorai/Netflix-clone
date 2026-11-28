@@ -866,7 +866,6 @@
         ring.style.transform = `translate(${rx}px,${ry}px)`;
         dot.style.transform = `translate(${mouse.px}px,${mouse.py}px)`;
       }
-
       updatePins();
       if (sceneObj) sceneObj.render(time, drift());
       frame++;
