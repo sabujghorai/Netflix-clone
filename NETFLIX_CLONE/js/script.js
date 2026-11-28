@@ -1074,7 +1074,6 @@
   /* ---------- boot ---------- */
   document.addEventListener('DOMContentLoaded', () => {
     const page = document.body.dataset.page;
-
     initLoader();
     initMouse();
     initCursor();
