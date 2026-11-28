@@ -958,7 +958,6 @@
       el.addEventListener('mouseleave', () => { el.style.transform = ''; });
     });
   }
-
   function initReveal() {
     const items = $$('[data-reveal]');
     if (!('IntersectionObserver' in window)) { items.forEach(i => i.classList.add('in')); return; }
