@@ -931,7 +931,6 @@
       mouse.ty = (e.clientY / window.innerHeight) * 2 - 1;
     }, { passive: true });
   }
-
   function initTilt(root = document) {
     $$('.tilt', root).forEach(el => {
       if (el._tilt) return;
