@@ -99,7 +99,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   const myList = () => store.get(KEYS.list, []);
   const normId = (v) => v.trim().toLowerCase();
   const isValidId = (v) => EMAIL_RE.test(v) || PHONE_RE.test(v.replace(/[\s-]/g, ''));
-
   function findUser(id, pw) {
     id = normId(id);
     if (id === DEMO.email && pw === DEMO.password) return { email: DEMO.email, name: DEMO.name, plan: 'Premium' };
