@@ -144,7 +144,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       }
     });
   }
-
   function cardEl(t) {
     const inList = myList().includes(t.id);
     const d = document.createElement('article');
