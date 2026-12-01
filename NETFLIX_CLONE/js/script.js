@@ -497,7 +497,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     html.classList.add('gl');
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
     renderer.setClearColor(0x000000, 0);
-
     const scene = new T.Scene();
     scene.fog = new T.Fog(0x070707, 16, 105);
     const camera = new T.PerspectiveCamera(60, 1, 0.1, 260);
