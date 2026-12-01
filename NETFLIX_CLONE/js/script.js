@@ -1,5 +1,6 @@
-/* ==========================================================
-   NETFLIX CLONE – script.js  (3D / scroll-driven edition)
+/*
+
+NETFLIX CLONE – script.js  (3D / scroll-driven edition)
 
    Sections
    1. helpers + data + auth
