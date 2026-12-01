@@ -501,7 +501,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     scene.fog = new T.Fog(0x070707, 16, 105);
     const camera = new T.PerspectiveCamera(60, 1, 0.1, 260);
     camera.position.set(0, 0, 10);
-
     /* lights (used by the 3D logo) */
     scene.add(new T.AmbientLight(0xffffff, 0.55));
     const key = new T.DirectionalLight(0xffffff, 1.1); key.position.set(5, 8, 10); scene.add(key);
