@@ -348,7 +348,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     $('#bb-play').addEventListener('click', () => playTitle(t));
     $('#bb-info').addEventListener('click', () => openModal(t));
   }
-
   /* navbar */
   function initNav() {
     const nav = $('#nav');
