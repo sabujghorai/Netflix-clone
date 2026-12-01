@@ -887,8 +887,7 @@
     $$('a[href="#"]').forEach(a => a.addEventListener('click', e => e.preventDefault()));
   }
   /* ==========================================================
-     5. EFFECTS : loader, cursor, tilt, magnetic, reveal, counters
-     ========================================================== */
+     5. EFFECTS : loader, cursor, tilt, magnetic, reveal, counters */
   function initLoader() {
     let first = true;
     try { first = !sessionStorage.getItem('nf_loaded'); sessionStorage.setItem('nf_loaded', '1'); } catch (e) { /* ignore */ }
