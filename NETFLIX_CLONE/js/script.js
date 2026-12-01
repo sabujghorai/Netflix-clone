@@ -84,7 +84,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   };
   const posterImg = (t, cls) =>
     `<img class="${cls}" src="${posterUrl(t)}" alt="" loading="lazy" decoding="async" draggable="false" onerror="__imgErr(this,${t.id},'p')">`;
-
   const GENRES = [
     { name: 'Action',   emoji: '💥', c: ['#b30000', '#2b0000'] },
     { name: 'Comedy',   emoji: '😂', c: ['#d89a2b', '#3a1a00'] },
