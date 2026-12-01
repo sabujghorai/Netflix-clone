@@ -121,7 +121,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     clearTimeout(toast._t);
     toast._t = setTimeout(() => t.classList.remove('show'), 2600);
   }
-
   function setError(field, msg) {
     if (!field) return;
     field.classList.toggle('invalid', !!msg);
