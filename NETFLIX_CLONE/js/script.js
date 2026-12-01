@@ -27,7 +27,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   const lerp = (a, b, t) => a + (b - a) * t;
   const smoothstep = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
   const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-
   const store = {
     get(k, d = null) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage blocked */ } },
