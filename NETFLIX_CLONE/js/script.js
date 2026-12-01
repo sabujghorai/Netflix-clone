@@ -172,7 +172,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     d.addEventListener('keydown', (e) => { if (e.key === 'Enter') openModal(t); });
     return d;
   }
-
   function rowEl(title, items, opts = {}) {
     const sec = document.createElement('section');
     sec.className = 'row' + (opts.memberOnly ? ' member-only' : '');
