@@ -44,7 +44,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     }
     return a;
   };
-
   /* catalogue (gradient "posters" – no external images needed) */
   const TITLES = [
     { id: 1,  title: 'Stranger Nights',   type: 'series', genre: 'Sci-Fi · Horror',    year: 2024, rating: '16+', match: 98, emoji: '🔦', c: ['#8a0020', '#14062e'], desc: 'When a boy vanishes after a power surge, a group of friends uncovers a hidden world beneath their quiet town.' },
