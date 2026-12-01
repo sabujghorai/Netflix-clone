@@ -69,7 +69,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   ];
   const byId = (id) => TITLES.find(t => t.id === Number(id));
   const grad = (t) => `linear-gradient(160deg, ${t.c[0]} 0%, ${t.c[1]} 100%)`;
-
   /* ---------- THUMBNAILS ----------
      1) your own file first:  images/<id>.jpg  (poster, 2:3)   and  images/banner-<id>.jpg (wide)
      2) otherwise a photo from picsum.photos (needs internet)
