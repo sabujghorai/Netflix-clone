@@ -109,7 +109,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   const state = { filter: 'all', q: '' };
   const scroll = { y: 0, max: 1, p: 0, vel: 0, lenis: null };
   const mouse = { x: 0, y: 0, px: innerWidth / 2, py: innerHeight / 2 };
-
   function goTop() {
     if (scroll.lenis) scroll.lenis.scrollTo(0, { duration: 1.2 });
     else window.scrollTo({ top: 0, behavior: 'smooth' });
