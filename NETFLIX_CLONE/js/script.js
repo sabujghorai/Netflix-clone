@@ -266,7 +266,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     renderRows();
     const mb = $('#modal-list'); if (mb) mb.textContent = l.includes(t.id) ? '✓ In My List' : '+ My List';
   }
-
   function playTitle(t) {
     if (!getSession()) { toast('Sign in to start watching'); setTimeout(() => (location.href = 'signin.html'), 900); return; }
     toast(`▶  Now playing “${t.title}” (demo)`);
