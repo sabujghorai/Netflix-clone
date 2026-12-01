@@ -1041,7 +1041,6 @@
       s2.classList.add('hidden'); s1.classList.remove('hidden');
       label.textContent = 'STEP 1 OF 2'; prog.classList.remove('full');
     });
-
     s2.addEventListener('submit', (e) => {
       e.preventDefault();
       const plan = ($('input[name=plan]:checked', s2) || {}).value || 'Standard';
