@@ -430,7 +430,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
         – camera flies through it all, driven by scroll
      ========================================================== */
   const TUNNEL_LEN = 440;
-
   function posterTexture(T, t) {
     const W = 300, H = 450;
     const c = document.createElement('canvas');
