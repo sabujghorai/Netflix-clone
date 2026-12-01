@@ -484,7 +484,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   function createScene(mode) {
     const T = window.THREE;
     if (!T) { html.classList.add('no-webgl'); return null; }
-
     const canvas = document.createElement('canvas');
     canvas.id = 'gl';
     canvas.setAttribute('aria-hidden', 'true');
