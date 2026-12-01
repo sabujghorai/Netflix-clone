@@ -422,7 +422,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       b.textContent = show ? 'Hide' : 'Show';
     }));
   }
-
   /* ==========================================================
      3. THREE.JS SCENE
         – 3D "N" logo that flies at you as you leave the hero
