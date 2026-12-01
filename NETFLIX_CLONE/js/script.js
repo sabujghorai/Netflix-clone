@@ -270,7 +270,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     if (!getSession()) { toast('Sign in to start watching'); setTimeout(() => (location.href = 'signin.html'), 900); return; }
     toast(`▶  Now playing “${t.title}” (demo)`);
   }
-
   /* modal */
   function openModal(t) {
     let m = $('.modal');
