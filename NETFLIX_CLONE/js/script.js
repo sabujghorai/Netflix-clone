@@ -113,7 +113,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     if (scroll.lenis) scroll.lenis.scrollTo(0, { duration: 1.2 });
     else window.scrollTo({ top: 0, behavior: 'smooth' });
   }
-
   function toast(msg) {
     let t = $('.toast');
     if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); }
