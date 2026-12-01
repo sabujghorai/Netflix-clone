@@ -398,7 +398,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       });
     });
   }
-
   function initEmailForms() {
     $$('.email-form').forEach(form => {
       const input = $('input', form), err = $('.form-err', form);
