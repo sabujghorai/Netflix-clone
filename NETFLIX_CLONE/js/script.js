@@ -363,7 +363,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       const av = $('#avatar'); if (av) av.textContent = (session.name || session.email || 'U').charAt(0).toUpperCase();
       const who = $('#menu-who'); if (who) who.textContent = session.email;
     }
-
     const profile = $('.profile');
     if (profile) {
       $('#avatar-btn').addEventListener('click', (e) => { e.stopPropagation(); $('.menu', profile).classList.toggle('open'); });
