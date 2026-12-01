@@ -466,7 +466,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     let y = H - 30 - (lines.length - 1) * 34;
     lines.forEach(l => { x.fillText(l, W / 2, y); y += 34; });
     x.restore();
-
     rr(26); x.lineWidth = 3; x.strokeStyle = 'rgba(255,255,255,.28)'; x.stroke();
     const tex = new T.CanvasTexture(c);
     tex.generateMipmaps = false;
