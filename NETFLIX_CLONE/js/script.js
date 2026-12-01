@@ -481,7 +481,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     x.fillStyle = g; x.fillRect(0, 0, 128, 128);
     return new T.CanvasTexture(c);
   }
-
   function createScene(mode) {
     const T = window.THREE;
     if (!T) { html.classList.add('no-webgl'); return null; }
