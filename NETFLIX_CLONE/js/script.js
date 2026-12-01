@@ -388,7 +388,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       if (state.filter !== 'all') goTop();
     }));
   }
-
   function initFaq() {
     $$('.faq-item').forEach(item => {
       const q = $('.faq-q', item), a = $('.faq-a', item);
