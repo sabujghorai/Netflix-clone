@@ -977,9 +977,7 @@
   function initMarquee() {
     $$('.mq-track').forEach(t => { t.innerHTML = t.innerHTML + t.innerHTML; });
   }
-  /* ==========================================================
-     6. PAGES
-     ========================================================== */
+/* 6. PAGES */
   function initSignin() {
     if (getSession()) { location.replace('index.html'); return; }
     const form = $('#signin-form');
