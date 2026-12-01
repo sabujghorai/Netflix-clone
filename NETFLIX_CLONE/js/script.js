@@ -370,7 +370,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     }
     const out = $('#signout');
     if (out) out.addEventListener('click', () => { store.del(KEYS.session); location.href = 'index.html'; });
-
     const search = $('.search');
     if (search) {
       const input = $('input', search);
