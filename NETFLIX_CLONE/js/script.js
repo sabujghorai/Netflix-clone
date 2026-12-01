@@ -94,7 +94,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     { name: 'Anime',    emoji: '🍥', c: ['#7a1aff', '#0a0224'] },
     { name: 'Mystery',  emoji: '🕵️', c: ['#1d4d2a', '#050f08'] }
   ];
-
   const getUsers = () => store.get(KEYS.users, []);
   const getSession = () => store.get(KEYS.session, null);
   const myList = () => store.get(KEYS.list, []);
