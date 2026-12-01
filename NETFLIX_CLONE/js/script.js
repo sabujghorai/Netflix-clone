@@ -473,7 +473,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     tex.magFilter = T.LinearFilter;
     return tex;
   }
-
   function glowTexture(T, inner, outer) {
     const c = document.createElement('canvas'); c.width = c.height = 128;
     const x = c.getContext('2d');
