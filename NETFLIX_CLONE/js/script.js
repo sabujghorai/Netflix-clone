@@ -11,8 +11,7 @@
 
    Needs (loaded by each HTML page from a CDN):
      three.js r128  – 3D scene   (optional: falls back to CSS background)
-     Lenis          – smooth scroll (optional: falls back to native)
-   ========================================================== */
+     Lenis          – smooth scroll (optional: falls back to native) */
 (() => {
   'use strict';
 
