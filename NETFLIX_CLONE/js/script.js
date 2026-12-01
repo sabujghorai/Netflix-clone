@@ -237,7 +237,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     host.appendChild(rowEl('Coming Soon', shuffle(TITLES).slice(0, 12), { memberOnly: true }));
     host.appendChild(rowEl('Short & Sweet: Under 2 Hours', shuffle(TITLES.filter(t => t.type === 'movie')), { memberOnly: true }));
   }
-
   function renderGenres() {
     const grid = $('#genre-grid');
     if (!grid) return;
