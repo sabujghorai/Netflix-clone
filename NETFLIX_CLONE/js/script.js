@@ -19,9 +19,7 @@
   const html = document.documentElement;
   html.classList.add('js');
 
-  /* ==========================================================
-     1. HELPERS + DATA + AUTH
-     ========================================================== */
+  /* 1. HELPERS + DATA + AUTH */
   const $  = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
