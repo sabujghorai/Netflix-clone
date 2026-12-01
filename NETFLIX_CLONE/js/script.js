@@ -257,7 +257,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     });
     initTilt(grid);
   }
-
   function toggleList(t) {
     const l = myList();
     const i = l.indexOf(t.id);
