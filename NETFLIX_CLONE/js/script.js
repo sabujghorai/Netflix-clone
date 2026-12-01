@@ -912,7 +912,7 @@
     })(t0);
   }
   function initCursor() {
-    // Use the native browser cursor.
+    // Use the native browser cursor
     document.documentElement.classList.remove('has-cursor');
     document.querySelectorAll('.cursor-dot, .cursor-ring').forEach(el => el.remove());
 }
