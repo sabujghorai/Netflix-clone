@@ -105,7 +105,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     return getUsers().find(u => u.email === id && u.password === pw) || null;
   }
   const userExists = (id) => normId(id) === DEMO.email || getUsers().some(u => u.email === normId(id));
-
   /* 2. UI : toast, errors, background fallback, cards, rows, modal */
   const state = { filter: 'all', q: '' };
   const scroll = { y: 0, max: 1, p: 0, vel: 0, lenis: null };
