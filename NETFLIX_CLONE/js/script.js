@@ -192,7 +192,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     $('.next', sec).addEventListener('click', () => track.scrollBy({ left: track.clientWidth * .85, behavior: 'smooth' }));
     return sec;
   }
-
   function gridEl(title, items, emptyMsg) {
     const sec = document.createElement('section');
     sec.className = 'row';
