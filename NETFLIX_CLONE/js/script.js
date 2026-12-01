@@ -1054,7 +1054,7 @@
       setTimeout(() => (location.href = 'signin.html?registered=1'), 900);
     });
   }
-  /* ---------- boot ---------- */
+  /*  boot  */
   document.addEventListener('DOMContentLoaded', () => {
     const page = document.body.dataset.page;
     initLoader();
