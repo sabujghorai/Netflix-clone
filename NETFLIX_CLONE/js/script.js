@@ -205,7 +205,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     sec.appendChild(g);
     return sec;
   }
-
   function renderRows() {
     const host = $('#rows');
     if (!host) return;
