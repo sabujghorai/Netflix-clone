@@ -130,7 +130,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   /* CSS poster wall – used as the fallback background if WebGL is unavailable */
   const posterTile = (t) =>
     `<div class="poster-tile" style="--g:${grad(t)}">${posterImg(t, 'pt-img')}<span class="pt-emoji">${t.emoji}</span><span class="pt-title">${t.title}</span></div>`;
-
   function buildPosterWalls() {
     const cols = window.innerWidth < 700 ? 4 : window.innerWidth < 1200 ? 6 : 9;
     $$('[data-wall]').forEach(wall => {
