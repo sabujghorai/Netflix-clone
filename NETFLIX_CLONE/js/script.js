@@ -32,7 +32,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage blocked */ } },
     del(k) { try { localStorage.removeItem(k); } catch { /* storage blocked */ } }
   };
-
   const KEYS = { users: 'nf_users', session: 'nf_session', email: 'nf_email', list: 'nf_mylist', remember: 'nf_remember' };
   const DEMO = { email: 'demo@netflix.com', password: '123456', name: 'Demo' };
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
