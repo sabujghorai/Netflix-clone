@@ -1060,7 +1060,7 @@
     initLoader();
     initMouse();
     initCursor();
-    buildPosterWalls();                 // CSS fallback background
+    buildPosterWalls(); // CSS fallback background
     initNav();
     initPwToggles();
     if (page === 'home') {
