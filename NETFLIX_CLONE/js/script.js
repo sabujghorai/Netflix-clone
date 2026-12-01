@@ -102,7 +102,6 @@
     { name: 'Mystery',  emoji: '🕵️', c: ['#1d4d2a', '#050f08'] }
   ];
 
-  /* auth / session */
   const getUsers = () => store.get(KEYS.users, []);
   const getSession = () => store.get(KEYS.session, null);
   const myList = () => store.get(KEYS.list, []);
