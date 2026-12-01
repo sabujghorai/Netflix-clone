@@ -488,7 +488,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     canvas.id = 'gl';
     canvas.setAttribute('aria-hidden', 'true');
     document.body.prepend(canvas);
-
     let renderer;
     try {
       renderer = new T.WebGLRenderer({ canvas, antialias: (window.devicePixelRatio || 1) < 2, alpha: true, powerPreference: 'high-performance' });
