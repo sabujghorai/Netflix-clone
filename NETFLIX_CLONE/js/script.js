@@ -36,7 +36,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   const DEMO = { email: 'demo@netflix.com', password: '123456', name: 'Demo' };
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   const PHONE_RE = /^\+?\d{10,13}$/;
-
   const shuffle = (arr) => {
     const a = [...arr];
     for (let i = a.length - 1; i > 0; i--) {
