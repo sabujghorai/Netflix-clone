@@ -13,6 +13,7 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
    Needs (loaded by each HTML page from a CDN):
      three.js r128  – 3D scene   (optional: falls back to CSS background)
      Lenis          – smooth scroll (optional: falls back to native) */
+     
 (() => {
   'use strict';
 
