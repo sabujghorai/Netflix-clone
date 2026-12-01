@@ -210,7 +210,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     if (!host) return;
     const logged = !!getSession();
     host.innerHTML = '';
-
     if (logged && (state.q || state.filter !== 'all')) {
       let pool = TITLES;
       if (state.filter === 'series') pool = pool.filter(t => t.type === 'series');
@@ -222,7 +221,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       host.appendChild(gridEl(heading, pool, empty));
       return;
     }
-
     const list = myList().map(byId).filter(Boolean);
     if (logged && list.length) host.appendChild(rowEl('My List', list, { memberOnly: true }));
     host.appendChild(rowEl('Trending Now', shuffle(TITLES).slice(0, 14)));
