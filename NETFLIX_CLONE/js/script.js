@@ -736,7 +736,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       const top = pin.top - scroll.y;
       if (top + pin.h < -60 || top > vh + 60) continue;
       const p = clamp(-top / Math.max(1, pin.h - vh));
-
       if (pin.type === 'words') {
         const n = pin.words.length;
         const k = Math.round(clamp(p / 0.82) * n);
