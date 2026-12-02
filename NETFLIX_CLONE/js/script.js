@@ -664,7 +664,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       rings.forEach(r => { r.rotation.z += r.userData.spin * 0.004; });
       streaks.forEach(s => { s.scale.z = s.userData.base * stretch; });
       dust.rotation.z = time * 0.00003;
-
       renderer.render(scene, camera);
     }
     return { render, resize };
