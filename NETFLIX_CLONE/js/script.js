@@ -780,7 +780,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       /* dt = 1 at 60fps, 0.5 at 120fps – keeps the feel identical on every screen */
       const dt = Math.min(3, (time - (loop._t || time)) / 16.667 || 1);
       loop._t = time;
-
       if (frame % 120 === 0) measureScroll();
       scroll.y = (scroll.lenis && typeof scroll.lenis.scroll === 'number') ? scroll.lenis.scroll : window.scrollY;
       scroll.vel += ((scroll.y - prevY) / dt - scroll.vel) * (1 - Math.pow(0.82, dt));
