@@ -785,7 +785,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       scroll.vel += ((scroll.y - prevY) / dt - scroll.vel) * (1 - Math.pow(0.82, dt));
       prevY = scroll.y;
       scroll.p = clamp(scroll.y / scroll.max);
-
       const mk = 1 - Math.pow(0.94, dt);
       mouse.x += (mouse.tx - mouse.x) * mk || 0;
       mouse.y += (mouse.ty - mouse.y) * mk || 0;
