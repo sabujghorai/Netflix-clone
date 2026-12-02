@@ -700,7 +700,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     pin.centers = pin.cards.map(c => c.offsetLeft + c.offsetWidth / 2);
     pin.maxShift = Math.max(0, pin.track.scrollWidth - window.innerWidth);
   }
-
   function initPins() {
     pins.length = 0;
     $$('.pin-text').forEach(sec => {
