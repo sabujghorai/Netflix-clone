@@ -715,7 +715,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     const tn = $('.tunnel');
     if (tn) pins.push({ sec: tn, type: 'tunnel', caps: $$('.t-cap', tn), bar: $('.t-bar i', tn), num: $('.t-num', tn), last: -1 });
   }
-
   /* layout is measured only on load / resize / content change (never per frame) */
   function measurePin(pin) {
     pin.hidden = pin.sec.offsetParent === null;
