@@ -770,7 +770,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     document.body.append(bar, ui);
     scroll.bar = bar; scroll.pct = $('#sp-pct', ui); scroll.pbar = $('b', ui);
   }
-
   /* master loop: smooth scroll → 3D scene → DOM effects */
   function startLoop(sceneObj) {
     let frame = 0, prevY = window.scrollY, rx = mouse.px, ry = mouse.py;
