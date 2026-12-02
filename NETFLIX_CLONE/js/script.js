@@ -620,7 +620,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       } else {
         camZ = 10 - ph * 4 - rest * TUNNEL_LEN;
       }
-
       /* camera drift + mouse parallax */
       const tx = mouse.x * 1.5 + Math.sin(rest * 18) * 0.9;
       const ty = -mouse.y * 1.0 + Math.cos(rest * 14) * 0.55;
