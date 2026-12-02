@@ -567,7 +567,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       scene.add(m);
       streaks.push(m);
     }
-
     /* ---------- 3D "N" logo (landing hero only) ---------- */
     let logo = null, logoMats = [], logoGlow = null;
     if (mode === 'hero') {
