@@ -634,7 +634,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       fov += ((60 + Math.min(speed * 0.35, 18)) - fov) * 0.08;
       if (Math.abs(camera.fov - fov) > 0.01) { camera.fov = fov; camera.updateProjectionMatrix(); }
       const stretch = 1 + Math.min(speed * 0.08, 9);
-
       /* logo */
       if (logo) {
         logo.visible = logoGlow.visible = ph < 0.995;
