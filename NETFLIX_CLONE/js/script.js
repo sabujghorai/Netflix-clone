@@ -536,7 +536,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       scene.add(m);
       rings.push(m);
     }
-
     /* ---------- dust particles ---------- */
     const PC = 2600;
     const pos = new Float32Array(PC * 3), col = new Float32Array(PC * 3);
