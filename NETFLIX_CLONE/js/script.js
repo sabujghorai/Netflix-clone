@@ -585,7 +585,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       const diag = new T.Shape(); diag.moveTo(0, H); diag.lineTo(B, H); diag.lineTo(W, 0); diag.lineTo(W - B, 0); diag.closePath();
       logo.add(mk(left, 0xb1060f), mk(right, 0xb1060f), mk(diag, 0xe50914));
       scene.add(logo);
-
       logoGlow = new T.Sprite(new T.SpriteMaterial({
         map: glowTexture(T, 'rgba(229,9,19,.85)', 'rgba(229,9,19,0)'), transparent: true, blending: T.AdditiveBlending, depthWrite: false, opacity: 0.7
       }));
