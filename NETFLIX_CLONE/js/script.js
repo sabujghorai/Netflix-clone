@@ -696,7 +696,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       track.appendChild(c);
     });
   }
-
   function measureGallery(pin) {
     pin.centers = pin.cards.map(c => c.offsetLeft + c.offsetWidth / 2);
     pin.maxShift = Math.max(0, pin.track.scrollWidth - window.innerWidth);
