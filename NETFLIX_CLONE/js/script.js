@@ -762,7 +762,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       }
     }
   }
-
   /* progress bar + percentage */
   function initProgressUI() {
     const bar = document.createElement('div'); bar.className = 'progress-top';
