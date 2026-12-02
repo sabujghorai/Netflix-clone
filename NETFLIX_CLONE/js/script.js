@@ -728,7 +728,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     measureScroll();
     pins.forEach(p => { if (p.type === 'h') measureGallery(p); measurePin(p); });
   }
-
   function updatePins() {
     const vh = window.innerHeight, vw = window.innerWidth;
     for (const pin of pins) {
