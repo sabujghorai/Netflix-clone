@@ -505,7 +505,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     scene.add(new T.AmbientLight(0xffffff, 0.55));
     const key = new T.DirectionalLight(0xffffff, 1.1); key.position.set(5, 8, 10); scene.add(key);
     const redLight = new T.PointLight(0xe50914, 2.2, 40); scene.add(redLight);
-
     /* ---------- poster tunnel ---------- */
     const texs = TITLES.map(t => posterTexture(T, t));
     const planeGeo = new T.PlaneGeometry(3, 4.5);
