@@ -525,7 +525,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       scene.add(m);
       posters.push(m);
     }
-
     /* ---------- glowing rings ---------- */
     const rings = [];
     for (let i = 0; i < 16; i++) {
