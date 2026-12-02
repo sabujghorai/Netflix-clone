@@ -775,7 +775,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
     let frame = 0, prevY = window.scrollY, rx = mouse.px, ry = mouse.py;
     const ring = $('.cursor-ring'), dot = $('.cursor-dot');
     const drift = () => scroll.max < 60;
-
     function loop(time) {
       if (scroll.lenis) scroll.lenis.raf(time);
       /* dt = 1 at 60fps, 0.5 at 120fps – keeps the feel identical on every screen */
