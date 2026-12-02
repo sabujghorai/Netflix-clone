@@ -591,7 +591,7 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       logoGlow.scale.set(20, 20, 1);
       scene.add(logoGlow);
     }
-    /* ---------- sizing ---------- */
+    /*  sizing */
     let wide = true;
     function resize() {
       const w = window.innerWidth, h = window.innerHeight;
