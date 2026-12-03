@@ -1,7 +1,6 @@
 /*
 
 NETFLIX CLONE – script.js  (3D / scroll-driven edition)
-
    Sections
    1. helpers + data + auth
    2. UI: toast, modal, cards, rows, billboard, genres
