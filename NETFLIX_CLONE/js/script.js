@@ -972,7 +972,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
       goTop();
     });
     [email, pass].forEach(i => i.addEventListener('input', () => setError(i.closest('.field'), '')));
-
     $('#back-link').addEventListener('click', (e) => {
       e.preventDefault();
       s2.classList.add('hidden'); s1.classList.remove('hidden');
