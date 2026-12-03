@@ -15,7 +15,6 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
      
 (() => {
   'use strict';
-
   const html = document.documentElement;
   html.classList.add('js');
 
