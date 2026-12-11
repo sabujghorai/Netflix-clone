@@ -14,8 +14,7 @@ body.playing { overflow: hidden; }
   .pin-text, .hscroll, .tunnel { height: auto; }
   .pin .sticky { position: static; height: auto; overflow: visible; padding-top: 60px; padding-bottom: 60px; }
   .h-head, .t-top { position: static; padding: 0 6%; }
-  .h-track { position: static; transform: none; width: auto; overflow-x: auto;
-    gap: 14px; padding: 24px 6%; scroll-snap-type: x mandatory; }
+  .h-track { position: static; width: auto; overflow-x: auto; gap: 14px; padding: 24px 6%; scroll-snap-type: x mandatory; }
   .h-card { flex-basis: 60vw; max-width: 260px; scroll-snap-align: center; }
   .h-bar, .t-bar, .t-num { display: none; }
   .t-cap { position: static; opacity: 1; transform: none; filter: none; transition: none; padding: 28px 6%; }
@@ -28,4 +27,8 @@ body.playing { overflow: hidden; }
     left: 0; right: 0; bottom: 0; background: #0b0b0b;
     padding: 10px 0 calc(10px + env(safe-area-inset-bottom, 0px)); }
   body.logged-in footer { padding-bottom: 110px; }
+
+  .poster-wall { display: none; }
+  .big-words .w { opacity: 1; }
+  .h-track, .h-card { transform: none !important; }
 }

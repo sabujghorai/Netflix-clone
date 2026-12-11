@@ -25,6 +25,7 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   const lerp = (a, b, t) => a + (b - a) * t;
   const smoothstep = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
   const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const LITE = matchMedia('(max-width: 900px), (pointer: coarse)').matches;
   const store = {
     get(k, d = null) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage blocked */ } },
@@ -266,7 +267,7 @@ NETFLIX CLONE – script.js  (3D / scroll-driven edition)
   }
   function playTitle(t) {
     if (!getSession()) { toast('Sign in to start watching'); setTimeout(() => (location.href = 'signin.html'), 900); return; }
-    toast(`▶  Now playing “${t.title}” (demo)`);
+    window.openPlayer(t, toast);
   }
   /* modal */
   function openModal(t) {
